@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [16.0, 51.0],
+            [17.0, 51.0],
+            [17.0, 52.0],
+            [16.0, 52.0],
+            [16.0, 51.0]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Region Alpha",
+        "population": 120000,
+        "category": "urban"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [18.0, 50.0],
+            [19.0, 50.0],
+            [19.0, 51.0],
+            [18.0, 51.0],
+            [18.0, 50.0]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Region Beta",
+        "population": 85000,
+        "category": "rural"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [20.0, 52.0]
+      },
+      "properties": {
+        "name": "Station Gamma",
+        "population": 0,
+        "category": "station"
+      }
+    }
+  ]
+}
