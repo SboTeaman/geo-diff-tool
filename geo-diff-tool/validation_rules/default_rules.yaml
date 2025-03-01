@@ -1,0 +1,36 @@
+---
+# Default validation rules for geo-diff-tool
+version: "1.0"
+
+geometry:
+  max_vertices: 100000
+  allow_self_intersection: false
+  coordinate_bounds:
+    longitude: [-180.0, 180.0]
+    latitude: [-90.0, 90.0]
+
+attributes:
+  max_null_ratio: 0.5
+  check_type_consistency: true
+  numeric_outlier_sigma: 5.0
+
+topology:
+  sliver_area_threshold: 1.0e-6
+  check_overlaps: true
+  check_duplicates: true
+
+diff:
+  default_tolerance: 0.001
+  default_match_strategy: "ID"
+  default_id_column: "id"
+
+security:
+  max_file_size_gb: 10
+  allowed_extensions:
+    - ".geojson"
+    - ".json"
+    - ".gpkg"
+    - ".shp"
+    - ".fgb"
+    - ".parquet"
+  path_traversal_check: true
