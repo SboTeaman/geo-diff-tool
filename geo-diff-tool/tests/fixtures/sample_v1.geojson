@@ -1,0 +1,89 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "properties": {
+        "id": 1,
+        "name": "District Alpha",
+        "area": 12.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [10.0, 50.0],
+            [10.5, 50.0],
+            [10.5, 50.5],
+            [10.0, 50.5],
+            [10.0, 50.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "properties": {
+        "id": 2,
+        "name": "District Beta",
+        "area": 8.3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [11.0, 50.0],
+            [11.5, 50.0],
+            [11.5, 50.5],
+            [11.0, 50.5],
+            [11.0, 50.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "properties": {
+        "id": 3,
+        "name": "District Gamma",
+        "area": 15.1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [12.0, 50.0],
+            [12.8, 50.0],
+            [12.8, 50.8],
+            [12.0, 50.8],
+            [12.0, 50.0]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "properties": {
+        "id": 4,
+        "name": "District Delta",
+        "area": 6.7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [13.0, 50.0],
+            [13.4, 50.0],
+            [13.4, 50.4],
+            [13.0, 50.4],
+            [13.0, 50.0]
+          ]
+        ]
+      }
+    }
+  ]
+}

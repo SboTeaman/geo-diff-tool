@@ -1,0 +1,65 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Śródmieście", "ludnosc": 116000, "powierzchnia_km2": 15.6, "kod": "07" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [20.9800, 52.2200], [21.0500, 52.2200],
+          [21.0500, 52.2600], [20.9800, 52.2600],
+          [20.9800, 52.2200]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Mokotów", "ludnosc": 213000, "powierzchnia_km2": 35.4, "kod": "08" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [20.9700, 52.1700], [21.0800, 52.1700],
+          [21.0800, 52.2200], [20.9700, 52.2200],
+          [20.9700, 52.1700]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Praga-Południe", "ludnosc": 180000, "powierzchnia_km2": 22.1, "kod": "09" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [21.0500, 52.2100], [21.1500, 52.2100],
+          [21.1500, 52.2600], [21.0500, 52.2600],
+          [21.0500, 52.2100]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Wola", "ludnosc": 140000, "powierzchnia_km2": 19.3, "kod": "06" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [20.9300, 52.2200], [20.9800, 52.2200],
+          [20.9800, 52.2600], [20.9300, 52.2600],
+          [20.9300, 52.2200]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ursynów", "ludnosc": 155000, "powierzchnia_km2": 44.7, "kod": "13" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [20.9900, 52.1000], [21.1000, 52.1000],
+          [21.1000, 52.1700], [20.9900, 52.1700],
+          [20.9900, 52.1000]
+        ]]
+      }
+    }
+  ]
+}

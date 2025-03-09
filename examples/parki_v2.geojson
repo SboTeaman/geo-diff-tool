@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Park Łazienki", "area_ha": 80, "typ": "park_miejski", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [21.0355, 52.2153] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ogród Saski", "area_ha": 15, "typ": "park_miejski", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [21.0024, 52.2407] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Las Kabacki", "area_ha": 902, "typ": "las", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [21.0812, 52.1201] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Park Wilanowski", "area_ha": 45, "typ": "park_zabytkowy", "wstep": "platny" },
+      "geometry": { "type": "Point", "coordinates": [21.0884, 52.1651] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Pole Mokotowskie", "area_ha": 70, "typ": "park_miejski", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [20.9987, 52.2051] }
+    }
+  ]
+}

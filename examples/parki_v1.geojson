@@ -1,0 +1,30 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Park Łazienki", "area_ha": 76, "typ": "park_miejski", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [21.0355, 52.2153] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ogród Saski", "area_ha": 15, "typ": "park_miejski", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [21.0024, 52.2407] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Las Kabacki", "area_ha": 902, "typ": "las", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [21.0812, 52.1201] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Park Skaryszewski", "area_ha": 58, "typ": "park_miejski", "wstep": "bezplatny" },
+      "geometry": { "type": "Point", "coordinates": [21.0601, 52.2312] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ogród Botaniczny UW", "area_ha": 5, "typ": "ogrod", "wstep": "platny" },
+      "geometry": { "type": "Point", "coordinates": [21.0297, 52.2186] }
+    }
+  ]
+}

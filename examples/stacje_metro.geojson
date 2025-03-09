@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "name": "Centrum", "linia": "M1", "rok_otwarcia": 1995, "pasazerowie_dziennie": 55000 }, "geometry": { "type": "Point", "coordinates": [21.0092, 52.2319] } },
+    { "type": "Feature", "properties": { "name": "Ratusz Arsenal", "linia": "M1", "rok_otwarcia": 1995, "pasazerowie_dziennie": 42000 }, "geometry": { "type": "Point", "coordinates": [21.0058, 52.2422] } },
+    { "type": "Feature", "properties": { "name": "Świętokrzyska", "linia": "M1", "rok_otwarcia": 1995, "pasazerowie_dziennie": 38000 }, "geometry": { "type": "Point", "coordinates": [21.0104, 52.2375] } },
+    { "type": "Feature", "properties": { "name": "Politechnika", "linia": "M1", "rok_otwarcia": 1995, "pasazerowie_dziennie": 30000 }, "geometry": { "type": "Point", "coordinates": [21.0136, 52.2198] } },
+    { "type": "Feature", "properties": { "name": "Pole Mokotowskie", "linia": "M1", "rok_otwarcia": 1998, "pasazerowie_dziennie": 28000 }, "geometry": { "type": "Point", "coordinates": [21.0012, 52.2098] } },
+    { "type": "Feature", "properties": { "name": "Rondo ONZ", "linia": "M2", "rok_otwarcia": 2015, "pasazerowie_dziennie": 48000 }, "geometry": { "type": "Point", "coordinates": [20.9984, 52.2315] } },
+    { "type": "Feature", "properties": { "name": "Rondo Daszyńskiego", "linia": "M2", "rok_otwarcia": 2015, "pasazerowie_dziennie": 35000 }, "geometry": { "type": "Point", "coordinates": [20.9838, 52.2325] } },
+    { "type": "Feature", "properties": { "name": "Nowy Świat – Uniwersytet", "linia": "M2", "rok_otwarcia": 2015, "pasazerowie_dziennie": 52000 }, "geometry": { "type": "Point", "coordinates": [21.0215, 52.2312] } },
+    { "type": "Feature", "properties": { "name": "Stadion Narodowy", "linia": "M2", "rok_otwarcia": 2015, "pasazerowie_dziennie": 29000 }, "geometry": { "type": "Point", "coordinates": [21.0438, 52.2402] } },
+    { "type": "Feature", "properties": { "name": "Dworzec Wileński", "linia": "M2", "rok_otwarcia": 2015, "pasazerowie_dziennie": 33000 }, "geometry": { "type": "Point", "coordinates": [21.0527, 52.2532] } }
+  ]
+}
