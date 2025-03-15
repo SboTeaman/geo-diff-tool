@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "DZ-001", "nr_ewidencyjny": "12/3", "powierzchnia_m2": 1200, "wlasciciel": "Jan Kowalski", "przeznaczenie": "mieszkaniowe" },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.030, 52.220], [21.033, 52.220], [21.033, 52.222], [21.030, 52.222], [21.030, 52.220]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "DZ-002", "nr_ewidencyjny": "12/4", "powierzchnia_m2": 950, "wlasciciel": "Anna Nowak", "przeznaczenie": "mieszkaniowe" },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.033, 52.220], [21.036, 52.220], [21.036, 52.222], [21.033, 52.222], [21.033, 52.220]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "DZ-003", "nr_ewidencyjny": "13/1", "powierzchnia_m2": 2400, "wlasciciel": "Gmina Warszawa", "przeznaczenie": "usługowe" },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.030, 52.222], [21.036, 52.222], [21.036, 52.225], [21.030, 52.225], [21.030, 52.222]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "DZ-004", "nr_ewidencyjny": "14/2", "powierzchnia_m2": 600, "wlasciciel": "Piotr Wiśniewski", "przeznaczenie": "rolnicze" },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.036, 52.220], [21.038, 52.220], [21.038, 52.222], [21.036, 52.222], [21.036, 52.220]]] }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "B001", "nazwa": "Biurowiec Alfa", "kondygnacje": 8, "stan": "istniejący", "rok_budowy": 2005 },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.012, 52.231], [21.013, 52.231], [21.013, 52.232], [21.012, 52.232], [21.012, 52.231]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "B002", "nazwa": "Kamienica Stara", "kondygnacje": 4, "stan": "do rozbiórki", "rok_budowy": 1923 },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.015, 52.235], [21.016, 52.235], [21.016, 52.236], [21.015, 52.236], [21.015, 52.235]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "B003", "nazwa": "Magazyn Logistyczny", "kondygnacje": 1, "stan": "istniejący", "rok_budowy": 1998 },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.009, 52.225], [21.012, 52.225], [21.012, 52.227], [21.009, 52.227], [21.009, 52.225]]] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "B004", "nazwa": "Szkoła Podstawowa nr 12", "kondygnacje": 3, "stan": "istniejący", "rok_budowy": 1976 },
+      "geometry": { "type": "Polygon", "coordinates": [[[21.020, 52.228], [21.022, 52.228], [21.022, 52.229], [21.020, 52.229], [21.020, 52.228]]] }
+    }
+  ]
+}

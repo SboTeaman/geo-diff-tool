@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "id": "LAT-001", "typ": "latarnia", "moc_W": 70, "stan": "sprawna", "ulica": "ul. Marszałkowska" }, "geometry": { "type": "Point", "coordinates": [21.005, 52.230] } },
+    { "type": "Feature", "properties": { "id": "LAT-002", "typ": "latarnia", "moc_W": 70, "stan": "uszkodzona", "ulica": "ul. Marszałkowska" }, "geometry": { "type": "Point", "coordinates": [21.006, 52.230] } },
+    { "type": "Feature", "properties": { "id": "LAT-003", "typ": "latarnia", "moc_W": 70, "stan": "sprawna", "ulica": "ul. Marszałkowska" }, "geometry": { "type": "Point", "coordinates": [21.007, 52.230] } },
+    { "type": "Feature", "properties": { "id": "HYD-001", "typ": "hydrant", "srednica_mm": 80, "cisnienie_bar": 4.2, "ulica": "ul. Złota" }, "geometry": { "type": "Point", "coordinates": [21.003, 52.233] } },
+    { "type": "Feature", "properties": { "id": "HYD-002", "typ": "hydrant", "srednica_mm": 80, "cisnienie_bar": 3.8, "ulica": "ul. Złota" }, "geometry": { "type": "Point", "coordinates": [21.005, 52.233] } },
+    { "type": "Feature", "properties": { "id": "SL-001", "typ": "slup_energetyczny", "napiecie_kV": 15, "stan": "sprawny", "ulica": "al. Jerozolimskie" }, "geometry": { "type": "Point", "coordinates": [21.010, 52.226] } },
+    { "type": "Feature", "properties": { "id": "SL-002", "typ": "slup_energetyczny", "napiecie_kV": 15, "stan": "sprawny", "ulica": "al. Jerozolimskie" }, "geometry": { "type": "Point", "coordinates": [21.013, 52.226] } }
+  ]
+}
