@@ -1,8 +1,6 @@
-import os
 from pathlib import Path
 from unittest.mock import AsyncMock, MagicMock, patch
 
-import geopandas as gpd
 import pytest
 from shapely.geometry import Point, Polygon
 

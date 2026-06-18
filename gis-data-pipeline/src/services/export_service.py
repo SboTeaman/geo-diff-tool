@@ -1,11 +1,9 @@
-import io
 import json
 import tempfile
 from pathlib import Path
 
 import geopandas as gpd
 from geoalchemy2.functions import ST_AsGeoJSON
-from shapely.geometry import shape
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
 
